@@ -1,0 +1,29 @@
+import dateIcon from '../assets/date.png'
+import timeIcon from '../assets/time.png'
+import venueIcon from '../assets/venue.png'
+
+const items = [
+  { icon: dateIcon, label: 'DATE', value: '24 Sept 2026' },
+  { icon: timeIcon, label: 'TIME', value: '5:00 PM' },
+  { icon: venueIcon, label: 'VENUE', value: <>SM City Manila<br />Cinema 4</> },
+]
+
+export default function EventDetails() {
+  return (
+    <section className="event-details" id="history">
+      <div className="section-inner">
+        <div className="event-card">
+          {items.map(({ icon, label, value }) => (
+            <article className="event-item" key={label}>
+              <img className="event-icon" src={icon} alt="" />
+              <div>
+                <span>{label}</span>
+                <p>{value}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
