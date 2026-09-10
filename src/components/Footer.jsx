@@ -8,7 +8,9 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-pixels left" />
       <div className="footer-pixels right" />
-      <img className="enc-logo" src={encLogo} alt="Every Nation Campus" />
+      <a href="https://church.victorytaft.org/every-nation-campus" target="_blank" rel="noreferrer" aria-label="Every Nation Campus">
+        <img className="enc-logo" src={encLogo} alt="Every Nation Campus" />
+      </a>
       <div className="enc-subtitle">TAFT</div>
       <p>3rd floor of University Mall, 2507 Taft Avenue,<br className="mobile-break" /> Malate, Manila, Metro Manila</p>
       <div className="socials">

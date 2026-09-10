@@ -10,6 +10,7 @@ const questions = [
   'If you could visit any place in the Philippines, where would you go?',
   'What is one small win you had this week?',
   'Who is someone who has encouraged you recently?',
+  'Ano ang pinaka-importante na Biyaheng essential for you?'
 ]
 
 export default function ConversationStarters() {
