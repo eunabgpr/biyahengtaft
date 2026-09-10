@@ -183,18 +183,53 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .starter-card span { flex: 1; font-weight: 700; }
 .starter-card b { font-size: 28px; }
-.gif-card {
-  width: min(620px, 100%);
-  min-height: 340px;
+.conversation-starter {
+  position: relative;
+  width: min(760px, calc(100% - 110px));
+  aspect-ratio: 1183 / 670;
   margin: 0 auto;
-  border-radius: 34px;
-  background: #d9d9d9;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
   display: grid;
-  place-content: center;
-  gap: 12px;
-  font-family: 'Courier New', monospace;
+  place-items: center;
 }
-.gif-card small { font-family: Arial, sans-serif; font-size: 12px; font-weight: 600; opacity: .65; padding: 0 22px; }
+.conversation-question {
+  width: 68%;
+  margin: 0;
+  color: var(--navy);
+  font-family: 'Courier New', monospace;
+  font-size: clamp(18px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+.conversation-starter.is-shuffling .conversation-question {
+  animation: question-roll .15s steps(2, end) infinite;
+}
+.shuffle-handle {
+  position: absolute;
+  right: -110px;
+  top: 40%;
+  width: 112px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+.shuffle-handle img { display: block; width: 100%; height: auto; }
+.shuffle-handle:hover { transform: translateY(-50%) scale(1.04); }
+.shuffle-handle:disabled { cursor: wait; opacity: .8; }
+.shuffle-handle.is-pulled { animation: handle-pull .15s ease-in-out infinite alternate; }
+@keyframes handle-pull {
+  from { transform: translateY(-50%) rotate(-2deg); }
+  to { transform: translateY(-50%) rotate(2deg); }
+}
+@keyframes question-roll {
+  0% { transform: translateY(-5px); opacity: .35; }
+  100% { transform: translateY(5px); opacity: 1; }
+}
 
 .footer {
   position: relative;
@@ -246,7 +281,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .event-action { min-width: 0; flex: 1; padding: 16px 12px; font-size: 11px; }
   .starter-list { grid-template-columns: 1fr; }
   .conversation { padding-bottom: 120px; }
-  .gif-card { min-height: 300px; }
+  .conversation-starter { width: calc(100% - 55px); }
+  .shuffle-handle { right: -47px; width: 78px; }
   .floating-register {
     left: 50%;
     right: auto;
