@@ -8,10 +8,9 @@ export default function Navbar() {
       </a>
 
       <nav className="desktop-nav" aria-label="Primary navigation">
-        <a href="#history">HISTORY</a>
-        <a href="#events">EVENTS</a>
-        <a href="#theme">THEME</a>
-        <a href="#testimonies">TESTIMONIES</a>
+        <a href="#events">EVENT</a>
+        <a href="#theme">MEET NEW PEOPLE</a>
+        <a href="#testimonies">TOOLS</a>
       </nav>
 
       <button className="menu-button" aria-label="Open navigation menu" type="button">

@@ -1,6 +1,8 @@
 import dateIcon from '../assets/date.png'
 import timeIcon from '../assets/time.png'
 import venueIcon from '../assets/venue.png'
+import toolsIcon from '../assets/tools.png'
+import connectMeIcon from '../assets/ConnectMe.png'
 
 const items = [
   { icon: dateIcon, label: 'DATE', value: '24 Sept 2026' },
@@ -22,6 +24,16 @@ export default function EventDetails() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="event-actions" aria-label="Quick links">
+          <a className="event-action" href="https://gospel-toolkit-two.vercel.app/home" target="_blank" rel="noreferrer">
+            <img src={toolsIcon} alt="" aria-hidden="true" />
+            TOOLS
+          </a>
+          <a className="event-action" href="https://church.victorytaft.org/connect" target="_blank" rel="noreferrer">
+            <img src={connectMeIcon} alt="" aria-hidden="true" />
+            CONNECT ME
+          </a>
         </div>
       </div>
     </section>
