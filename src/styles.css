@@ -230,7 +230,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .brand strong { font-size: 18px; }
   .hero img { min-height: 320px; object-fit: cover; object-position: center; }
   .conversation-heading { margin-bottom: 38px; }
-  .conversation h2 { width: min(440px, calc(100% - 76px)); font-size: 20px; line-height: 1.5; }
+  .conversation h2 { width: min(440px, calc(100% - 76px)); font-size: 16px; line-height: 1.5; }
   .conversation-ray-left-middle { left: 8px; }
   .conversation-ray-right-middle { right: 8px; }
   .conversation-ray-left-top, .conversation-ray-left-bottom { left: 50px; }
