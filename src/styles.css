@@ -209,7 +209,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .shuffle-handle {
   position: absolute;
-  right: -110px;
+  right: -111px;
   top: 40%;
   width: 112px;
   padding: 0;
@@ -281,8 +281,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .event-action { min-width: 0; flex: 1; padding: 16px 12px; font-size: 11px; }
   .starter-list { grid-template-columns: 1fr; }
   .conversation { padding-bottom: 120px; }
-  .conversation-starter { width: calc(100% - 55px); }
-  .shuffle-handle { right: -47px; width: 78px; }
+  .conversation-starter { width: calc(100% - 90px); }
+  .conversation-question { font-size: clamp(14px, 4vw, 22px); }
+  .shuffle-handle { right: -40px; width: 40px; }
   .floating-register {
     left: 50%;
     right: auto;
