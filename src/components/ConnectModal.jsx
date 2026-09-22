@@ -111,7 +111,7 @@ export default function ConnectModal() {
               target="_blank"
               rel="noreferrer"
             >
-              OPEN LINK
+              CONNECT ME
             </a>
           </div>
         </div>
